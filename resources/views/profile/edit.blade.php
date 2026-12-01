@@ -12,7 +12,7 @@
     <main class="wrap">
         <header class="top">
             <a class="brand" href="{{ route('activities.index') }}">student<span>plan</span></a>
-            <div class="profile-header-actions"><a class="back" href="{{ route('activities.index') }}">Kembali ke jadwal</a><form method="POST" action="{{ route('logout') }}">@csrf<button class="logout-button" type="submit">Keluar</button></form></div>
+            <a class="button primary back" href="{{ route('activities.index') }}">Kembali ke jadwal</a>
         </header>
 
         <section class="profile-hero">
@@ -37,7 +37,7 @@
                     <span class="section-icon" aria-hidden="true">01</span>
                     <div>
                         <h2>Informasi akun</h2>
-                        <p>Nama dan kontak untuk akun StudentPlan.</p>
+                        <p>Nama dan email untuk akun StudentPlan.</p>
                     </div>
                 </div>
 
@@ -54,11 +54,6 @@
                         @error('email')<span class="error">{{ $message }}</span>@enderror
                     </div>
 
-                    <div class="field full">
-                        <label for="phone">Nomor telepon</label>
-                        <input id="phone" name="phone" type="tel" value="{{ old('phone', $user->phone) }}" autocomplete="tel" maxlength="30" placeholder="Contoh: 081234567890">
-                        @error('phone')<span class="error">{{ $message }}</span>@enderror
-                    </div>
                 </div>
             </section>
 
