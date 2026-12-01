@@ -79,6 +79,16 @@
                         <h2>Daftar aktivitas
                         </h2><span class="count">{{ $activities->count() }} aktivitas</span>
                     </div>
+                    <section class="activity-progress" aria-label="Progres aktivitas selesai">
+                        <div class="activity-progress-copy">
+                            <span class="activity-progress-label">Progres selesai</span>
+                            <strong>{{ $done }} <small>dari {{ $total }} aktivitas</small></strong>
+                        </div>
+                        <span class="activity-progress-percent">{{ $total ? round($done/$total*100) : 0 }}%</span>
+                        <div class="activity-progress-track" role="progressbar" aria-label="Aktivitas terselesaikan" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ $total ? round($done/$total*100) : 0 }}">
+                            <i style="width:{{ $total ? round($done/$total*100) : 0 }}%"></i>
+                        </div>
+                    </section>
                     <form class="filters" method="GET">
                         <input type="search" name="q" placeholder="Cari aktivitas..." value="{{ request('q') }}">
                         <select name="category">
@@ -152,16 +162,6 @@
                             <b>Catat selagi ingat</b>
                             <p>Masukkan kuliah, praktikum, rapat, dan janji temu di satu daftar.
                             </p>
-                        </div>
-                    </div>
-                    <div>
-                        <h3>Progres selesai
-                        </h3>
-                        <div class="meta">{{ $done }} dari {{ $total }} aktivitas
-                        </div>
-                        <div class="progress"><i style="width:{{ $total ? round($done/$total*100) : 0 }}%"></i>
-                        </div>
-                        <div class="meta" style="margin-top:7px">{{ $total ? round($done/$total*100) : 0 }}% terselesaikan
                         </div>
                     </div>
                     <section class="week-agenda" aria-labelledby="week-agenda-title">
