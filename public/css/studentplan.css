@@ -241,7 +241,7 @@ a { color: inherit; }
 .activity-progress-copy small { color: #788075; font: 500 10px 'DM Sans', sans-serif; }
 .activity-progress-percent { color: #245fa8; font: 800 23px/1 Manrope, sans-serif; letter-spacing: -.8px; }
 .activity-progress-track { grid-column: 1 / -1; height: 8px; overflow: hidden; border-radius: 999px; background: #dce7f5; }
-.activity-progress-track i { display: block; height: 100%; min-width: 0; border-radius: inherit; background: #3478c8; transition: width .4s ease; }
+.activity-progress-track i { display: block; height: 100%; min-width: 0; border-radius: inherit; background: linear-gradient(90deg, #4f8edb 0%, #6ca9e8 55%, #89bce9 100%); box-shadow: 0 1px 5px rgb(52 120 200 / 24%); transition: width .4s ease; }
 .filters { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(112px, .7fr) minmax(128px, .8fr) minmax(120px, .75fr) auto; align-items: center; gap: 7px; margin-bottom: 12px; }
 .filters input, .filters select { width: 100%; min-width: 0; height: 37px; padding: 0 10px; border: 1px solid #e7e3da; border-radius: 999px; background: #faf8f2; color: #62675f; font-size: 10px; }
 .filters input:focus, .filters select:focus { border-color: #9caf98; outline: 2px solid rgb(41 76 60 / 10%); }
